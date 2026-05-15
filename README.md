@@ -4,7 +4,9 @@
 
 ## 演示效果
 
-[firecrawl_final_v5.mp4](firecrawl_final_v5.mp4) — 以 Firecrawl 为例的 40 秒营销视频成品
+<video src="firecrawl_final_v5.mp4" controls muted width="100%"></video>
+
+以 Firecrawl 为例的 40 秒营销视频成品
 
 ## 功能
 
