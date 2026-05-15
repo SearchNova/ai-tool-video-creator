@@ -4,7 +4,7 @@
 
 ## 演示效果
 
-<video src="firecrawl_final_v5.mp4" controls muted width="100%"></video>
+<video src="https://github.com/SearchNova/ai-tool-video-creator/releases/download/demo/firecrawl_final_v5.mp4" controls muted width="100%"></video>
 
 以 Firecrawl 为例的 40 秒营销视频成品
 
