@@ -2,39 +2,27 @@
 
 适用于 [Claude Code](https://claude.ai/code) 的 Skill，用于自动化创作 AI 工具推荐营销视频。
 
+## 演示效果
+
+[firecrawl_final_v5.mp4](firecrawl_final_v5.mp4) — 以 Firecrawl 为例的 40 秒营销视频成品
+
 ## 功能
 
-每日搜索一个爆款 AI 工具，自动生成包含配音、字幕、场景动画的 40 秒营销视频，输出为 MP4 格式。
+每日搜索一个爆款 AI 工具，自动生成包含配音、字幕、场景动画的营销视频，输出为 MP4 格式。
 
 ## 视频结构
 
-- **7 场景 12 句** 固定结构
-- Hook 痛点共鸣 → 痛点放大 → 产品引入 → 教学演示（安装/使用/功能/MCP）→ 数据背书 → 特点展示 → CTA
+7 场景 12 句固定结构：
 
-## 技术栈
-
-| 组件 | 工具 |
-|------|------|
-| 视频渲染 | [HyperFrames](https://github.com/opyate/hyperframes) (headless Chrome + Puppeteer) |
-| 动画 | GSAP 3.14 Timeline |
-| 配音 | Edge TTS (`zh-CN-YunjianNeural`) |
-| 音频处理 | ffmpeg (silencedetect, atempo, amix) |
-| 运行时 | Node 22 |
-
-## 前置依赖
-
-```bash
-# HyperFrames
-npm install hyperframes
-
-# Edge TTS
-pip install edge-tts
-
-# 系统字体（emoji 渲染必需）
-sudo apt-get install -y fonts-noto-color-emoji libnss3 libnspr4 libasound2t64
-
-# ffmpeg（静态二进制文件）
-```
+| 场景 | 句数 | 内容 |
+|------|------|------|
+| Hook | 2 | 痛点共鸣，引发好奇 |
+| 痛点放大 | 2 | 具体使用场景 |
+| 产品引入 | 1 | 工具名称+定位 |
+| 教学演示 | 4 | 安装/使用/功能/MCP |
+| 数据背书 | 1 | 用户数+效果数据 |
+| 特点展示 | 1 | 关键性能指标 |
+| CTA | 1 | 温和引导 |
 
 ## 使用方式
 
@@ -42,12 +30,20 @@ sudo apt-get install -y fonts-noto-color-emoji libnss3 libnspr4 libasound2t64
 
 > "搜索一个爆款 AI 工具并创作分享视频"
 
-Claude 将自动完成：搜索 → 写文案 → 生成配音 → 渲染视频 → 混音输出。
+Claude 将自动完成：搜索工具 → 创作文案 → 生成配音 → 渲染视频 → 混音输出。
+
+## 技术栈
+
+- **视频渲染**: HyperFrames (headless Chrome + Puppeteer)
+- **动画**: GSAP Timeline
+- **配音**: Edge TTS
+- **音频处理**: ffmpeg
 
 ## 文件说明
 
 ```
 .claude/skills/ai-tool-video-creator.md   # Skill 定义文件
+firecrawl_final_v5.mp4                    # 演示视频（Firecrawl 案例）
 ```
 
 ## 许可证
