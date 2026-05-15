@@ -4,9 +4,9 @@
 
 ## 演示效果
 
-<video src="https://github.com/SearchNova/ai-tool-video-creator/releases/download/demo/firecrawl_final_v5.mp4" controls muted width="100%"></video>
+[![Demo](demo_preview.gif)](https://github.com/SearchNova/ai-tool-video-creator/releases/tag/demo)
 
-以 Firecrawl 为例的 40 秒营销视频成品
+以 Firecrawl 为例的 40 秒营销视频成品（点击预览图查看完整视频）
 
 ## 功能
 
